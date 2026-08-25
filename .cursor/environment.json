@@ -1,0 +1,20 @@
+{
+  "name": "Zahran",
+  "install": "npm ci || npm install",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm run dev:server",
+      "description": "Express API (tsx watch) on http://localhost:3001"
+    },
+    {
+      "name": "client",
+      "command": "npm run dev:client",
+      "description": "Vite/React dev server on http://localhost:5173 (proxies /api to the server)"
+    }
+  ],
+  "ports": [
+    { "name": "api", "port": 3001 },
+    { "name": "web", "port": 5173 }
+  ]
+}
